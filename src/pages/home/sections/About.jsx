@@ -62,6 +62,7 @@ const About = () => {
           <div className={`max-w-xl mx-auto text-center mb-16 transition-all duration-700 delay-100 transform ${
             isVisible ? 'translate-y-0' : 'translate-y-10'
           }`}>
+
             <h2
               className="text-xl font-medium mb-3"
               style={{ color: brandColors.secondary }}
@@ -135,9 +136,10 @@ const About = () => {
               </div>
 
               {/* Text Column with stylish layout */}
-              <div className={`w-full lg:w-1/2 p-6 md:p-8 rounded-xl bg-white shadow-lg transition-all duration-700 delay-300 transform ${
+              <div className={`w-full lg:w-1/2 text-left p-6 md:p-8 rounded-xl bg-white shadow-lg transition-all duration-700 delay-300 transform ${
                 isVisible ? 'translate-x-0 opacity-100' : 'translate-x-10 opacity-0'
               }`}>
+
                 {/* Vision Statement in highlight box */}
                 <div 
                   className={`p-4 mb-6 rounded-lg transition-all duration-700 delay-400 transform ${
