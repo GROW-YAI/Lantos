@@ -110,13 +110,13 @@ const Footer = () => {
             className="flex flex-col space-y-4 md:col-span-1"
           >
             <h3
-              className="text-xl font-bold"
+              className="text-left text-xl font-bold"
               style={{ color: brandColors.primary }}
             >
               Lanto&apos;s Creative Concept
             </h3>
             <p
-              className="text-sm leading-relaxed"
+              className="text-sm leading-relaxed text-left"
               style={{ color: brandColors.dark }}
             >
               Innovating at the intersection of technology and sustainability to
@@ -153,7 +153,7 @@ const Footer = () => {
             className="flex flex-col space-y-4 md:col-span-1"
           >
             <h3
-              className="text-xl font-bold"
+              className="text-xl font-bold text-left"
               style={{ color: brandColors.primary }}
             >
               Quick Links
@@ -192,7 +192,7 @@ const Footer = () => {
             className="flex flex-col space-y-4 md:col-span-1"
           >
             <h3
-              className="text-xl font-bold"
+              className="text-xl font-bold text-left"
               style={{ color: brandColors.primary }}
             >
               Contact Us
@@ -249,7 +249,7 @@ const Footer = () => {
           style={{ borderColor: `${brandColors.dark}20` }}
         >
           <p
-            className="text-sm text-center sm:text-left mb-4 sm:mb-0"
+            className="text-sm text-left mb-4 sm:mb-0"
             style={{ color: brandColors.dark }}
           >
             © {currentYear} Lanto&apos;s Creative Concept. All rights reserved.

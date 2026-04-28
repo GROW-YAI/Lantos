@@ -193,7 +193,7 @@ const SmartTable = () => {
           </div>
           
           {/* Shop All CTA Button */}
-          <div className="text-center mt-16">
+          <div className="text-left mt-16 ml-4">
             <a 
               href={getShopAllLink()}
               target="_blank"

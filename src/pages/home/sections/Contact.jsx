@@ -75,11 +75,11 @@ const Contact = () => {
       
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 w-full">
         {/* Section heading with accent color combination */}
-        <div className="text-center mb-12">
+        <div className="text-left mb-12 ml-4">
           <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">
             <span style={{ color: brandColors.secondary }}>Contact</span> <span style={{ color: brandColors.light }}>Us</span>
           </h2>
-          <div className="w-24 h-1 mx-auto" style={{ background: `linear-gradient(to right, ${brandColors.secondary}, ${brandColors.primary})` }}></div>
+          <div className="w-24 h-1" style={{ background: `linear-gradient(to right, ${brandColors.secondary}, ${brandColors.primary})` }}></div>
         </div>
         
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -92,11 +92,11 @@ const Contact = () => {
             transition={{ duration: 0.5 }}
             viewport={{ once: true }}
           >
-            <h3 className="text-3xl font-bold mb-6" style={{ color: brandColors.dark }}>
+            <h3 className="text-3xl font-bold mb-6 text-left" style={{ color: brandColors.dark }}>
               Get In <span style={{ color: brandColors.secondary }}>Touch</span>
             </h3>
             
-            <p className="text-lg leading-relaxed mb-8" style={{ color: brandColors.dark }}>
+            <p className="text-left text-lg leading-relaxed mb-8" style={{ color: brandColors.dark }}>
               Have questions or want to learn more? We would love to hear from you. Fill out the form or give us a call and our team will get back to you as soon as possible.
             </p>
             
@@ -107,7 +107,7 @@ const Contact = () => {
                   <Phone size={20} style={{ color: brandColors.primary }} />
                 </div>
                 <div>
-                  <h4 className="font-semibold mb-1" style={{ color: brandColors.dark }}>Phone</h4>
+                  <h4 className="text-left font-semibold mb-1" style={{ color: brandColors.dark }}>Phone</h4>
                   <a 
                     href={`tel:${contactNumber}`} 
                     className="text-gray-600 hover:underline transition-colors duration-300"
@@ -118,14 +118,14 @@ const Contact = () => {
               </div>
               
               <div className="flex items-start">
-                <div className="p-3 rounded-full mr-4" style={{ backgroundColor: `${brandColors.secondary}15` }}>
+                <div className="text-left p-3 rounded-full mr-4" style={{ backgroundColor: `${brandColors.secondary}15` }}>
                   <Mail size={20} style={{ color: brandColors.secondary }} />
                 </div>
                 <div>
-                  <h4 className="font-semibold mb-1" style={{ color: brandColors.dark }}>Email</h4>
+                  <h4 className="text-left font-semibold mb-1" style={{ color: brandColors.dark }}>Email</h4>
                   <a 
                     href="mailto:info@lantoscreative.com" 
-                    className="text-gray-600 hover:underline transition-colors duration-300"
+                    className="text-left text-gray-600 hover:underline transition-colors duration-300"
                   >
                     lantoscreativeconcept@gmail.com
                   </a>
@@ -133,13 +133,13 @@ const Contact = () => {
               </div>
               
               <div className="flex items-start">
-                <div className="p-3 rounded-full mr-4" style={{ backgroundColor: `${brandColors.primary}15` }}>
+                <div className="text-left p-3 rounded-full mr-4" style={{ backgroundColor: `${brandColors.primary}15` }}>
                   <MessageCircle size={20} style={{ color: brandColors.primary }} />
                 </div>
                 <div>
-                  <h4 className="font-semibold mb-1" style={{ color: brandColors.dark }}>Hours</h4>
+                  <h4 className="text-left font-semibold mb-1" style={{ color: brandColors.dark }}>Hours</h4>
                   <p className="text-gray-600">Monday - Friday: 9am - 5pm</p>
-                  <p className="text-gray-600">Saturday: 10am - 2pm</p>
+                  <p className="text-left text-gray-600">Saturday: 10am - 2pm</p>
                 </div>
               </div>
             </div>
@@ -166,7 +166,7 @@ const Contact = () => {
             transition={{ duration: 0.5, delay: 0.2 }}
             viewport={{ once: true }}
           >
-            <h3 className="text-3xl font-bold mb-6" style={{ color: brandColors.dark }}>
+            <h3 className="text-left text-3xl font-bold mb-6" style={{ color: brandColors.dark }}>
               Send <span style={{ color: brandColors.primary }}>Message</span>
             </h3>
             

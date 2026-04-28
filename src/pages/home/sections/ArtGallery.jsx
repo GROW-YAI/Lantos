@@ -132,7 +132,7 @@ const ArtGallery = () => {
                 {/* Product Info */}
                 <div className="p-6">
                   <div className="flex justify-between items-start mb-2">
-                    <h4 className="text-lg font-bold" style={{ color: brandColors.dark }}>
+                    <h4 className="text-lg font-bold text-left" style={{ color: brandColors.dark }}>
                       {product.name}
                     </h4>
                     <div 
@@ -144,7 +144,7 @@ const ArtGallery = () => {
                   </div>
                   
                   <p 
-                    className="text-sm mb-4"
+                    className="text-sm mb-4 text-left"
                     style={{ color: `${brandColors.dark}CC` }}
                   >
                     {product.description}

@@ -90,7 +90,7 @@ const Innovator = () => {
           {/* Content Section */}
           <div className="space-y-6 order-1 lg:order-2">
             <div 
-              className="p-6 rounded-xl mb-8"
+              className="p-6 rounded-xl mb-8 text-left"
               style={{ 
                 backgroundColor: `${brandColors.primary}10`,
                 borderLeft: `4px solid ${brandColors.primary}`
